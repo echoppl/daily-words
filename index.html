@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
-<!-- build: 2026-12-24-v1 (daily) -->
+<!-- build: 2026-12-25-v1 (daily) -->
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>每日 5 个英语单词</title>
@@ -297,67 +297,108 @@
 <!-- ====== DATA ====== -->
 <script type="application/json" id="word-data">{
   "today": {
-    "date": "2026-12-24",
-    "weekday": "星期四",
+    "date": "2026-12-25",
+    "weekday": "星期五",
     "words": [
       {
-        "word": "ownership",
-        "phonetic": "/ˈoʊnərʃɪp/",
+        "word": "rollback",
+        "phonetic": "/ˈroʊlbæk/",
         "pos": "n.",
-        "meaning": "所有权；主导权；主动担责的意识。职场高频：take ownership of（主动扛下、对…全权负责）、sense of ownership（主人翁意识）、shared ownership（共同负责）。和 responsibility 的区别：responsibility 是分给你的活，ownership 是\"这事我兜底、我推到底\"的态度，也是外企绩效评语里的常客。",
-        "meaning_short": "所有权；主导权；主动担责",
-        "example_en": "I want you to take <strong>ownership</strong> of this feature from design to launch.",
-        "example_cn": "我希望这个功能从设计到上线都由你全程负责到底。",
-        "tip": "own(拥有)+-ership：把事当成\"自己的\"，就不会甩锅；记牢固定搭配 take ownership of（主动接盘、扛到底）。",
-        "tip_short": "own(自己的)+ership：当自己事扛到底；take ownership of=主动全权负责"
+        "meaning": "（系统/代码的）回滚、回退；也可指政策或决定的撤销。职场/研发高频：do a rollback（执行回滚）、rollback to the previous version（回退到上一版本）、quick rollback（快速回滚）。发布出问题时，它和 hotfix（热修复）是一对常见应急手段。",
+        "meaning_short": "回滚；回退；撤销",
+        "example_en": "The new build broke login, so we had to do a quick <strong>rollback</strong> to the previous version.",
+        "example_cn": "新版本把登录搞崩了，我们只好迅速回滚到上一个版本。",
+        "tip": "roll(卷)+back(回)：把代码\"卷回去\"= 回滚；动词短语 roll back 分开写、名词 rollback 连写，发布事故里最常听到的一句是 Let's roll back.",
+        "tip_short": "roll+back：把版本卷回去=回滚；动词roll back/名词rollback；出事就Let's roll back"
       },
       {
-        "word": "dependency",
-        "phonetic": "/dɪˈpendənsi/",
+        "word": "staging",
+        "phonetic": "/ˈsteɪdʒɪŋ/",
         "pos": "n.",
-        "meaning": "依赖；依赖项（常用复数 dependencies）。职场/研发高频：external dependency（外部依赖）、dependency on（对…的依赖）、blocked by a dependency（被依赖卡住）、dependency graph（依赖关系图）。前端/项目排期里几乎每天出现。",
-        "meaning_short": "依赖；依赖项",
-        "example_en": "The release is blocked by an external <strong>dependency</strong> on the payment team.",
-        "example_cn": "这次发布被支付团队的一个外部依赖卡住了。",
-        "tip": "depend(依靠)+-ency：必须靠它才能往下走的东西 = 依赖项；和 blocker 配对记：dependency 是\"靠谁\"，blocker 是\"卡在哪\"。",
-        "tip_short": "depend(依靠)+ency：依赖项；vs blocker：dependency靠谁，blocker卡在哪"
+        "meaning": "（上生产前的）预发布环境、staging 环境；另有\"暂存、筹备\"之意。研发日常三件套：dev（开发）/ staging（预发）/ production（生产，简称 prod）；也说 staging server、deploy to staging、staging area（Git 暂存区）。",
+        "meaning_short": "预发布环境；暂存；筹备",
+        "example_en": "Please verify the fix on <strong>staging</strong> before we deploy to production.",
+        "example_cn": "上线前先在预发布环境验证一下这个修复。",
+        "tip": "stage(舞台/阶段)+-ing：上线前的\"彩排舞台\"= 预发环境；记牢 dev → staging → prod 三级跳，Git 里 git add 放进去的地方也叫 staging area（暂存区）。",
+        "tip_short": "stage(彩排舞台)+ing：上线前预发环境；dev→staging→prod；Git暂存区=staging area"
       },
       {
-        "word": "takeaway",
-        "phonetic": "/ˈteɪkəweɪ/",
-        "pos": "n.",
-        "meaning": "（会议/文章/讨论的）核心要点、收获；另义为\"外卖\"（英式，美式说 takeout）。职场高频：key takeaways（核心要点）、the main takeaway is…（最重要的结论是…）、actionable takeaway（能落地的收获）。",
-        "meaning_short": "核心要点；收获；外卖（英式）",
-        "example_en": "The main <strong>takeaway</strong> from today's review is that we need to cut scope.",
-        "example_cn": "今天评审最核心的结论是：我们得砍需求范围。",
-        "tip": "take(拿)+away(走)：散会后能\"带走\"的那几句话 = 要点；同一个词英式指打包带走的外卖（美式叫 takeout）。",
-        "tip_short": "take+away：能带走的核心结论；key takeaways=要点；英式=外卖"
+        "word": "minutes",
+        "phonetic": "/ˈmɪnɪts/",
+        "pos": "n. (pl.)",
+        "meaning": "会议纪要、记录（常用复数，完整说法 meeting minutes）；单数 minute 是\"分钟\"，也可指\"一会儿\"（Wait a minute）。职场高频：take minutes（做会议记录）、minutes of the meeting（会议纪要）、circulate the minutes（群发纪要）。",
+        "meaning_short": "会议纪要；记录（复数）；分钟",
+        "example_en": "Could someone send out the <strong>minutes</strong> from this morning's standup?",
+        "example_cn": "谁把今天早上站会的纪要发一下？",
+        "tip": "同一个词：minute=一分钟，加 s 变 minutes=会议纪要——会上\"一分一分记下来的东西\"；固定说法 take minutes（做纪要），比 write minutes 更地道。",
+        "tip_short": "minute分钟→minutes会议纪要（逐分记下）；take minutes=做纪要，send out=发纪要"
       },
       {
-        "word": "trash",
-        "phonetic": "/træʃ/",
-        "pos": "n. / v.",
-        "meaning": "垃圾；废物（美式，英式常用 rubbish）；也可指\"废话、烂内容\"，作动词是\"丢弃、狠批\"。生活高频：take out the trash（倒垃圾）、trash can / trash bin（垃圾桶）、trash bag（垃圾袋）。",
-        "meaning_short": "垃圾；废弃物；丢弃",
-        "example_en": "Could you take out the <strong>trash</strong> before you leave? It's starting to smell.",
-        "example_cn": "走之前能把垃圾倒了吗？开始有味儿了。",
-        "tip": "倒垃圾地道说法是 take out the trash（把垃圾拿出去），不是 clean trash；美式 trash = 英式 rubbish，口语里 \"That's trash\" 还能吐槽东西烂。",
-        "tip_short": "美式垃圾（英式rubbish）；倒垃圾=take out the trash，别说clean"
+        "word": "dishes",
+        "phonetic": "/ˈdɪʃɪz/",
+        "pos": "n. (pl.)",
+        "meaning": "碗碟、餐具（尤指饭后待洗的盘子碗）；也指\"一道道菜\"（main dishes）。生活超高频：do the dishes / wash the dishes（洗碗）、dishwasher（洗碗机）、dish rack（沥水架）。",
+        "meaning_short": "碗碟；餐具；菜肴（复数）",
+        "example_en": "I'll cook tonight if you <strong>do the dishes</strong> afterward.",
+        "example_cn": "今晚我做饭，你饭后负责洗碗。",
+        "tip": "单数 dish 是\"盘子/一道菜\"，复数 dishes 在口语里几乎专指\"一堆待洗的碗\"；地道说法是 do the dishes，别说 wash the bowls；洗碗机 = dishwasher。",
+        "tip_short": "dish盘子/菜→dishes待洗的碗碟；do the dishes=洗碗；dishwasher洗碗机"
       },
       {
-        "word": "hanger",
-        "phonetic": "/ˈhæŋər/",
+        "word": "parcel",
+        "phonetic": "/ˈpɑːrsl/",
         "pos": "n.",
-        "meaning": "衣架；挂架。生活高频：clothes hanger / coat hanger（衣架）、hang clothes on a hanger（把衣服挂在衣架上）、a rack of hangers（一排衣架）。搬家、收纳、衣柜场景常出现。",
-        "meaning_short": "衣架；挂架",
-        "example_en": "Could you grab a <strong>hanger</strong> from the closet? This shirt will wrinkle if I fold it.",
-        "example_cn": "能从衣柜拿个衣架吗？这件衬衫折起来会皱。",
-        "tip": "hang(挂)+-er（器具）：专门用来挂衣服的东西 = 衣架；顺便记 hang 的过去式 hung（悬挂），别和 hanged（绞死）混。",
-        "tip_short": "hang(挂)+er：挂衣服的器具=衣架；clothes hanger衣架，过去式hung"
+        "meaning": "包裹、小包（美式更常说 package）；短语 parcel out 意为\"分派、分配\"。生活高频：deliver a parcel（送包裹）、pick up a parcel（取包裹）、track a parcel（查快递）、parcel locker（快递柜）。收快递、租房签收场景天天见。",
+        "meaning_short": "包裹；小包（美式 package）",
+        "example_en": "Your <strong>parcel</strong> has been delivered to the locker downstairs.",
+        "example_cn": "你的包裹已经放到楼下的快递柜了。",
+        "tip": "parcel 常见于快递短信和驿站（英式/国际用法），美式口语更爱说 package；搭配 track a parcel（查物流）、parcel locker（快递柜），和 delivery（投递）配对记。",
+        "tip_short": "parcel=包裹（美式package）；快递短信高频；track a parcel查物流，parcel locker快递柜"
       }
     ]
   },
   "history": [
+    {
+      "date": "2026-12-24",
+      "weekday": "星期四",
+      "words": [
+        {
+          "word": "ownership",
+          "phonetic": "/ˈoʊnərʃɪp/",
+          "pos": "n.",
+          "meaning_short": "所有权；主导权；主动担责",
+          "tip_short": "own(自己的)+ership：当自己事扛到底；take ownership of=主动全权负责"
+        },
+        {
+          "word": "dependency",
+          "phonetic": "/dɪˈpendənsi/",
+          "pos": "n.",
+          "meaning_short": "依赖；依赖项",
+          "tip_short": "depend(依靠)+ency：依赖项；vs blocker：dependency靠谁，blocker卡在哪"
+        },
+        {
+          "word": "takeaway",
+          "phonetic": "/ˈteɪkəweɪ/",
+          "pos": "n.",
+          "meaning_short": "核心要点；收获；外卖（英式）",
+          "tip_short": "take+away：能带走的核心结论；key takeaways=要点；英式=外卖"
+        },
+        {
+          "word": "trash",
+          "phonetic": "/træʃ/",
+          "pos": "n. / v.",
+          "meaning_short": "垃圾；废弃物；丢弃",
+          "tip_short": "美式垃圾（英式rubbish）；倒垃圾=take out the trash，别说clean"
+        },
+        {
+          "word": "hanger",
+          "phonetic": "/ˈhæŋər/",
+          "pos": "n.",
+          "meaning_short": "衣架；挂架",
+          "tip_short": "hang(挂)+er：挂衣服的器具=衣架；clothes hanger衣架，过去式hung"
+        }
+      ]
+    },
     {
       "date": "2026-12-23",
       "weekday": "星期三",
@@ -1544,47 +1585,6 @@
           "pos": "adj./adv.",
           "meaning_short": "现场的；驻场办公",
           "tip_short": "人就钉在那个地点"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-02",
-      "weekday": "星期一",
-      "words": [
-        {
-          "word": "retain",
-          "phonetic": "/rɪˈteɪn/",
-          "pos": "v.",
-          "meaning_short": "保留；留住（人/客户）",
-          "tip_short": "往回握住不放，和 contain 同手"
-        },
-        {
-          "word": "spacious",
-          "phonetic": "/ˈspeɪʃəs/",
-          "pos": "adj.",
-          "meaning_short": "宽敞的；空间大的",
-          "tip_short": "space 加满，就是宽敞"
-        },
-        {
-          "word": "commit",
-          "phonetic": "/kəˈmɪt/",
-          "pos": "v.",
-          "meaning_short": "承诺；全力投入",
-          "tip_short": "把自己整个人押上去"
-        },
-        {
-          "word": "fragile",
-          "phonetic": "/ˈfrædʒl/",
-          "pos": "adj.",
-          "meaning_short": "易碎的；脆弱的",
-          "tip_short": "快递箱上印的那三个字"
-        },
-        {
-          "word": "curate",
-          "phonetic": "/ˈkjʊreɪt/",
-          "pos": "v.",
-          "meaning_short": "精选整理；策划内容",
-          "tip_short": "策展人干的活：挑完还得摆"
         }
       ]
     }
