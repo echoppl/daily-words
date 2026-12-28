@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
-<!-- build: 2026-12-25-v1 (daily) -->
+<!-- build: 2026-12-28-v1 (daily) -->
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>每日 5 个英语单词</title>
@@ -297,67 +297,108 @@
 <!-- ====== DATA ====== -->
 <script type="application/json" id="word-data">{
   "today": {
-    "date": "2026-12-25",
-    "weekday": "星期五",
+    "date": "2026-12-28",
+    "weekday": "星期一",
     "words": [
       {
-        "word": "rollback",
-        "phonetic": "/ˈroʊlbæk/",
+        "word": "async",
+        "phonetic": "/ˈeɪsɪŋk/",
+        "pos": "adj. / adv.",
+        "meaning": "异步的、非实时的；在职场协作里指「不要求立刻回复、各自按节奏推进」的沟通方式（asynchronous 的简称），反义词是 sync（同步/实时）。高频搭配：async communication、async update、把聊天状态设为 async。远程和跨时区团队里，先发一条 async update 再开会，能省掉大量无效会议。",
+        "meaning_short": "异步的；非实时的；不要求秒回",
+        "example_en": "Let's keep this <strong>async</strong> — drop your thoughts in the doc by Friday instead of calling a meeting.",
+        "example_cn": "这件事咱们异步处理吧——周五前把想法写进文档，不用专门开会。",
+        "tip": "a-(不)+sync(同步)=不同步；协作里 async=不要求秒回，sync=实时对齐；把状态设成 async 等于告诉同事「我稍后回，不用等我」。",
+        "tip_short": "a+sync(不同步)：不要求秒回；async update异步同步进度，vs sync实时开会"
+      },
+      {
+        "word": "triage",
+        "phonetic": "/ˈtriːɑːʒ/",
+        "pos": "n. / v.",
+        "meaning": "（按紧急程度）分诊、分级处理；原指医院急诊的分诊台，现在职场和研发里高频引申为「把一堆问题或需求按优先级排队」：bug triage（缺陷分级会）、triage the inbox（先挑最急的邮件回）、triage a crisis（先救最要紧的）。",
+        "meaning_short": "分诊；按轻重缓急分级处理",
+        "example_en": "We have 30 bugs before launch, so let's <strong>triage</strong> them and fix the blockers first.",
+        "example_cn": "上线前攒了 30 个 bug，我们先分级排一下，优先修卡住流程的那些。",
+        "tip": "源自法语「分类」，和急诊分诊台同源；记成「先救命、再排号」，职场里 triage = 先挑最急最要命的干，别按先后顺序。发音注意结尾 /ɑːʒ/ 像「日」。",
+        "tip_short": "急诊分诊→按紧急度排队；bug triage缺陷分级；先救最要命的，别按顺序"
+      },
+      {
+        "word": "timeline",
+        "phonetic": "/ˈtaɪmlaɪn/",
         "pos": "n.",
-        "meaning": "（系统/代码的）回滚、回退；也可指政策或决定的撤销。职场/研发高频：do a rollback（执行回滚）、rollback to the previous version（回退到上一版本）、quick rollback（快速回滚）。发布出问题时，它和 hotfix（热修复）是一对常见应急手段。",
-        "meaning_short": "回滚；回退；撤销",
-        "example_en": "The new build broke login, so we had to do a quick <strong>rollback</strong> to the previous version.",
-        "example_cn": "新版本把登录搞崩了，我们只好迅速回滚到上一个版本。",
-        "tip": "roll(卷)+back(回)：把代码\"卷回去\"= 回滚；动词短语 roll back 分开写、名词 rollback 连写，发布事故里最常听到的一句是 Let's roll back.",
-        "tip_short": "roll+back：把版本卷回去=回滚；动词roll back/名词rollback；出事就Let's roll back"
+        "meaning": "时间线、时间安排、项目进度表；既指「一件事从开始到结束的关键节点列表」，也常用于表达「时间表是否来得及」：on timeline（按计划）、ahead of / behind timeline（提前 / 落后）、tight timeline（时间很紧）、miss the timeline（赶不上进度）。",
+        "meaning_short": "时间线；进度表；时间安排",
+        "example_en": "With only two people on this, can we still hit the <strong>timeline</strong> for next month's release?",
+        "example_cn": "只有两个人做这个，下个月上线的进度还赶得上吗？",
+        "tip": "time(时间)+line(线)：把里程碑串成一条线 = 进度表；搭配 hit / meet the timeline（赶上进度）、slip the timeline（进度滑坡），比 schedule 更强调节点与先后。",
+        "tip_short": "time+line：把节点串成一条线；hit the timeline赶上进度，slip滑期"
       },
       {
-        "word": "staging",
-        "phonetic": "/ˈsteɪdʒɪŋ/",
+        "word": "cutlery",
+        "phonetic": "/ˈkʌtləri/",
         "pos": "n.",
-        "meaning": "（上生产前的）预发布环境、staging 环境；另有\"暂存、筹备\"之意。研发日常三件套：dev（开发）/ staging（预发）/ production（生产，简称 prod）；也说 staging server、deploy to staging、staging area（Git 暂存区）。",
-        "meaning_short": "预发布环境；暂存；筹备",
-        "example_en": "Please verify the fix on <strong>staging</strong> before we deploy to production.",
-        "example_cn": "上线前先在预发布环境验证一下这个修复。",
-        "tip": "stage(舞台/阶段)+-ing：上线前的\"彩排舞台\"= 预发环境；记牢 dev → staging → prod 三级跳，Git 里 git add 放进去的地方也叫 staging area（暂存区）。",
-        "tip_short": "stage(彩排舞台)+ing：上线前预发环境；dev→staging→prod；Git暂存区=staging area"
+        "meaning": "餐具（刀、叉、勺的总称，英式常用；美式更常说 silverware 或 flatware）。注意不含盘子碗——那些叫 dishes。生活高频：set the table with cutlery（摆餐具）、cutlery drawer（放刀叉的抽屉）、a cutlery set（一套餐具），在餐厅、民宿和搬家采购清单里经常出现。",
+        "meaning_short": "餐具（刀叉勺总称，英式）",
+        "example_en": "Could you grab some <strong>cutlery</strong> from the kitchen drawer before we eat?",
+        "example_cn": "开饭前能从厨房拿点刀叉勺过来吗？",
+        "tip": "cut(切)+lery：用来「切」的那套家伙 = 刀叉勺；和 dishes（碗碟）互补：cutlery 管刀叉勺，dishes 管盘碗；美式说 silverware，哪怕不是银的也这么叫。",
+        "tip_short": "cut(切)+lery=刀叉勺；与dishes(碗碟)互补；美式叫silverware"
       },
       {
-        "word": "minutes",
-        "phonetic": "/ˈmɪnɪts/",
-        "pos": "n. (pl.)",
-        "meaning": "会议纪要、记录（常用复数，完整说法 meeting minutes）；单数 minute 是\"分钟\"，也可指\"一会儿\"（Wait a minute）。职场高频：take minutes（做会议记录）、minutes of the meeting（会议纪要）、circulate the minutes（群发纪要）。",
-        "meaning_short": "会议纪要；记录（复数）；分钟",
-        "example_en": "Could someone send out the <strong>minutes</strong> from this morning's standup?",
-        "example_cn": "谁把今天早上站会的纪要发一下？",
-        "tip": "同一个词：minute=一分钟，加 s 变 minutes=会议纪要——会上\"一分一分记下来的东西\"；固定说法 take minutes（做纪要），比 write minutes 更地道。",
-        "tip_short": "minute分钟→minutes会议纪要（逐分记下）；take minutes=做纪要，send out=发纪要"
-      },
-      {
-        "word": "dishes",
-        "phonetic": "/ˈdɪʃɪz/",
-        "pos": "n. (pl.)",
-        "meaning": "碗碟、餐具（尤指饭后待洗的盘子碗）；也指\"一道道菜\"（main dishes）。生活超高频：do the dishes / wash the dishes（洗碗）、dishwasher（洗碗机）、dish rack（沥水架）。",
-        "meaning_short": "碗碟；餐具；菜肴（复数）",
-        "example_en": "I'll cook tonight if you <strong>do the dishes</strong> afterward.",
-        "example_cn": "今晚我做饭，你饭后负责洗碗。",
-        "tip": "单数 dish 是\"盘子/一道菜\"，复数 dishes 在口语里几乎专指\"一堆待洗的碗\"；地道说法是 do the dishes，别说 wash the bowls；洗碗机 = dishwasher。",
-        "tip_short": "dish盘子/菜→dishes待洗的碗碟；do the dishes=洗碗；dishwasher洗碗机"
-      },
-      {
-        "word": "parcel",
-        "phonetic": "/ˈpɑːrsl/",
+        "word": "bulb",
+        "phonetic": "/bʌlb/",
         "pos": "n.",
-        "meaning": "包裹、小包（美式更常说 package）；短语 parcel out 意为\"分派、分配\"。生活高频：deliver a parcel（送包裹）、pick up a parcel（取包裹）、track a parcel（查快递）、parcel locker（快递柜）。收快递、租房签收场景天天见。",
-        "meaning_short": "包裹；小包（美式 package）",
-        "example_en": "Your <strong>parcel</strong> has been delivered to the locker downstairs.",
-        "example_cn": "你的包裹已经放到楼下的快递柜了。",
-        "tip": "parcel 常见于快递短信和驿站（英式/国际用法），美式口语更爱说 package；搭配 track a parcel（查物流）、parcel locker（快递柜），和 delivery（投递）配对记。",
-        "tip_short": "parcel=包裹（美式package）；快递短信高频；track a parcel查物流，parcel locker快递柜"
+        "meaning": "灯泡；也指球状物（如蒜瓣、鳞茎）。居家高频：light bulb（灯泡）、change / replace a bulb（换灯泡）、LED bulb（LED 灯泡）、burnt-out bulb（烧坏的灯泡）。习语 a light bulb moment 表示「灵光一闪、突然想通」。",
+        "meaning_short": "灯泡；球状物（如鳞茎）",
+        "example_en": "The kitchen <strong>bulb</strong> burnt out again — we should switch to LEDs.",
+        "example_cn": "厨房灯泡又烧坏了，咱们该换成 LED 的了。",
+        "tip": "脑子里「亮起一个灯泡」= 突然想通，这就是 light bulb moment；动词搭配 change / replace a bulb（换灯泡），烧坏说 burn out，别用 break。",
+        "tip_short": "light bulb灯泡；change a bulb换灯泡，burnt-out烧坏；light bulb moment=灵光一闪"
       }
     ]
   },
   "history": [
+    {
+      "date": "2026-12-25",
+      "weekday": "星期五",
+      "words": [
+        {
+          "word": "rollback",
+          "phonetic": "/ˈroʊlbæk/",
+          "pos": "n.",
+          "meaning_short": "回滚；回退；撤销",
+          "tip_short": "roll+back：把版本卷回去=回滚；动词roll back/名词rollback；出事就Let's roll back"
+        },
+        {
+          "word": "staging",
+          "phonetic": "/ˈsteɪdʒɪŋ/",
+          "pos": "n.",
+          "meaning_short": "预发布环境；暂存；筹备",
+          "tip_short": "stage(彩排舞台)+ing：上线前预发环境；dev→staging→prod；Git暂存区=staging area"
+        },
+        {
+          "word": "minutes",
+          "phonetic": "/ˈmɪnɪts/",
+          "pos": "n. (pl.)",
+          "meaning_short": "会议纪要；记录（复数）；分钟",
+          "tip_short": "minute分钟→minutes会议纪要（逐分记下）；take minutes=做纪要，send out=发纪要"
+        },
+        {
+          "word": "dishes",
+          "phonetic": "/ˈdɪʃɪz/",
+          "pos": "n. (pl.)",
+          "meaning_short": "碗碟；餐具；菜肴（复数）",
+          "tip_short": "dish盘子/菜→dishes待洗的碗碟；do the dishes=洗碗；dishwasher洗碗机"
+        },
+        {
+          "word": "parcel",
+          "phonetic": "/ˈpɑːrsl/",
+          "pos": "n.",
+          "meaning_short": "包裹；小包（美式 package）",
+          "tip_short": "parcel=包裹（美式package）；快递短信高频；track a parcel查物流，parcel locker快递柜"
+        }
+      ]
+    },
     {
       "date": "2026-12-24",
       "weekday": "星期四",
@@ -1544,47 +1585,6 @@
           "pos": "n.",
           "meaning_short": "翻新；装修",
           "tip_short": "让旧的重新变一次新"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-09",
-      "weekday": "星期一",
-      "words": [
-        {
-          "word": "deposit",
-          "phonetic": "/dɪˈpɒzɪt/",
-          "pos": "n./v.",
-          "meaning_short": "押金；存款；存放",
-          "tip_short": "押在那儿不动的钱"
-        },
-        {
-          "word": "utility",
-          "phonetic": "/juːˈtɪləti/",
-          "pos": "n.",
-          "meaning_short": "水电燃气等公用事业",
-          "tip_short": "租房广告里的“水电全包”"
-        },
-        {
-          "word": "renewal",
-          "phonetic": "/rɪˈnjuːəl/",
-          "pos": "n.",
-          "meaning_short": "续约；续期",
-          "tip_short": "让合同重新变新一次"
-        },
-        {
-          "word": "inventory",
-          "phonetic": "/ˈɪnvəntɔːri/",
-          "pos": "n.",
-          "meaning_short": "库存；盘点清单",
-          "tip_short": "把手里的东西全记本上"
-        },
-        {
-          "word": "onsite",
-          "phonetic": "/ˌɒnˈsaɪt/",
-          "pos": "adj./adv.",
-          "meaning_short": "现场的；驻场办公",
-          "tip_short": "人就钉在那个地点"
         }
       ]
     }
