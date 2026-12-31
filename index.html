@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
-<!-- build: 2026-12-30-v1 (daily) -->
+<!-- build: 2026-12-31-v1 (daily) -->
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>每日 5 个英语单词</title>
@@ -297,67 +297,108 @@
 <!-- ====== DATA ====== -->
 <script type="application/json" id="word-data">{
   "today": {
-    "date": "2026-12-30",
-    "weekday": "星期三",
+    "date": "2026-12-31",
+    "weekday": "星期四",
     "words": [
       {
-        "word": "retrospective",
-        "phonetic": "/ˌretrəˈspektɪv/",
-        "pos": "n. / adj.",
-        "meaning": "复盘会、回顾（敏捷里的 sprint retrospective，每个迭代结束后团队回看「哪些顺利、哪些卡顿、下次怎么改」，和 standup 是姊妹会）；作形容词指「回顾的、追溯的」。职场高频：hold a retrospective（开复盘会）、retro notes（复盘记录）、口语常简称 retro。",
-        "meaning_short": "复盘会；回顾的",
-        "example_en": "Let's save the open questions for the <strong>retrospective</strong> on Friday.",
-        "example_cn": "待确认的问题先留到周五的复盘会上讨论吧。",
-        "tip": "retro(向后)+spect(看)+ive=往回看=复盘；和 standup(每日站会) 配对：站会管今天，retro 管整个迭代；固定搭配 sprint retrospective / hold a retro。",
-        "tip_short": "retro(回)+spect(看)=往回看=复盘会；sprint retrospective迭代复盘，口语简称retro"
-      },
-      {
-        "word": "hotfix",
-        "phonetic": "/ˈhɒtfɪks/",
+        "word": "sign-off",
+        "phonetic": "/ˈsaɪn ɔːf/",
         "pos": "n.",
-        "meaning": "热修复、紧急补丁：不走常规发版流程，直接给线上版本打的紧急修复（hot = 线上滚烫、十万火急，fix = 修）。研发高频：ship a hotfix（发紧急修复）、hotfix branch（热修分支）、patch a production bug。和 rollback（回滚）是一对线上急救手段。",
-        "meaning_short": "热修复；紧急补丁",
-        "example_en": "Production is throwing 500s — we need to ship a <strong>hotfix</strong> before the alert wakes everyone up.",
-        "example_cn": "线上开始报 500 了，得赶紧发个热修复，别等告警把所有人都叫醒。",
-        "tip": "hot(线上滚烫/紧急)+fix(修)=不等发版直接补线上；搭配 ship / push a hotfix、hotfix branch；和 rollback 分工：能补就 hotfix，补不了就 rollback。",
-        "tip_short": "hot(线上紧急)+fix=热修复，跳过常规发版直接补线上；vs rollback回滚"
+        "meaning": "签字确认、批准放行：邮件或流程里「我确认过了，可以往下走」的那一下，常见于发版、上线、合同、报销前的最后一道确认。职场高频：get sign-off from（拿到某人的批准）、final sign-off（最终签批）、awaiting sign-off（等签字）、sign off on sth（动词短语，认可并放行）。和 approval 相近，但 sign-off 更强调「明确点头、责任落到签字人身上」，所以上线前常问 Who's giving sign-off?",
+        "meaning_short": "签字确认；批准放行",
+        "example_en": "We won't ship the release without <strong>sign-off</strong> from the security team.",
+        "example_cn": "没有安全团队的签字确认，这个版本我们不会发。",
+        "tip": "sign(签)+off(了结)=签完字这事就放行=签字确认；动词写 sign off on sth；区分 approval(笼统批准) vs sign-off(落到具体人签字的放行)，上线前那句 Who's signing off? 最经典。",
+        "tip_short": "sign(签)+off=签完放行；get sign-off from拿谁批准；动词sign off on，比approval更强调签字担责"
       },
       {
-        "word": "rollout",
-        "phonetic": "/ˈrəʊlaʊt/",
+        "word": "quarterly",
+        "phonetic": "/ˈkwɔːrtəli/",
+        "pos": "adj. / adv.",
+        "meaning": "季度的、按季度（每三个月一次）：一年分四个 quarter（Q1~Q4），年底正好是 Q4 收官。职场高频：quarterly review（季度复盘/绩效）、quarterly report（季报）、quarterly goals（季度目标）、quarterly bonus（季度奖金）；作副词指「按季度地」，如 paid quarterly（按季发放）。和 monthly（月度）、annual（年度）成一套。",
+        "meaning_short": "季度的；按季度（每三个月一次）",
+        "example_en": "Let's put the metrics review on the <strong>quarterly</strong> calendar instead of every week.",
+        "example_cn": "指标复盘别放每周了，挪到季度日程里吧。",
+        "tip": "quarter(四分之一/一刻钟)+ly=每四分之一年一次=季度；Q1~Q4 就是四个 quarter；配套记 monthly(月)/ quarterly(季)/ annual(年)，年末正是 Q4 收官。",
+        "tip_short": "quarter(四分之一年)+ly=季度；Q1~Q4、quarterly review季度复盘；monthly/quarterly/annual一套记"
+      },
+      {
+        "word": "revisit",
+        "phonetic": "/ˌriːˈvɪzɪt/",
+        "pos": "v.",
+        "meaning": "重新审视、再议、回头再看：不是「再参观一遍」，而是把已经讨论过、暂缓或定下来的话题再拿出来过一遍。职场高频：revisit the decision（重新评估这个决定）、let's revisit this next quarter（下季度再议）、revisit a requirement（回头重看需求）。比 review 更轻：review 是正式评审，revisit 常指「先搁着，之后再说」。",
+        "meaning_short": "重新审视；再议；回头再看",
+        "example_en": "We don't have the data yet — let's <strong>revisit</strong> this after the rollout.",
+        "example_cn": "现在还没数据，等上线后再回头议这件事吧。",
+        "tip": "re(再)+visit(看)：把旧议题再「拜访」一次=重新审视；会议里 Let's revisit this later=先挂起、以后再聊；比 review(正式评审)更随意。",
+        "tip_short": "re(再)+visit(看)=回头再看/再议；Let's revisit this later=先搁着以后聊；比review轻"
+      },
+      {
+        "word": "reservation",
+        "phonetic": "/ˌrezəˈveɪʃn/",
         "pos": "n.",
-        "meaning": "上线、逐步推行、分批发布：把新功能或新方案从一小部分用户开始，一步步铺到全量（动词短语 roll out 的名词形式）。职场高频：phased rollout（分阶段上线）、gradual rollout（灰度放量）、rollout plan（上线计划）。和 deploy 区别：deploy 是「把代码放上去」，rollout 强调「一层层铺给谁用」，常配 feature flag / canary。",
-        "meaning_short": "分批上线；逐步推行；灰度发布",
-        "example_en": "We'll do a <strong>rollout</strong> to 10% of users first, then open it up if the metrics look healthy.",
-        "example_cn": "先对 10% 的用户灰度放量，指标健康再全量开放。",
-        "tip": "来自 roll out(铺开)，像铺地毯一样一层层铺给用户；phased / gradual rollout = 分批 / 灰度上线；区分 deploy(部署代码) vs rollout(逐步放给用户)。",
-        "tip_short": "roll out(铺开)的名词=分批/灰度上线；phased rollout分阶段放量，vs deploy只管部署"
+        "meaning": "预订、预约；也指「保留意见」。生活高频：make a reservation（订位/订房）、a reservation for two（两人位）、without a reservation（没预订）、New Year's Eve dinner reservation（跨年晚餐订位）。职场里 I have some reservations about this 不是「我有预订」，而是「我有所保留、有顾虑」，一词两义别搞混。",
+        "meaning_short": "预订；预约；（对某事的）保留意见",
+        "example_en": "I booked a <strong>reservation</strong> for two on New Year's Eve — let's not be late.",
+        "example_cn": "跨年夜我订了两人的位子，别迟到啊。",
+        "tip": "reserve(保留)+ation：先把位置「给你留着」=预订；留着不表态=保留意见，所以 I have reservations=我有顾虑；订位说 make a reservation，动词直接用 book。",
+        "tip_short": "reserve(留)+ation=先给你留位=预订；I have reservations=有保留意见/顾虑；订位make a reservation"
       },
       {
-        "word": "drawer",
-        "phonetic": "/drɔː(r)/",
-        "pos": "n.",
-        "meaning": "抽屉：桌柜、床头柜里能拉出来、推进去的格子。租房收纳高频：kitchen drawer（厨房抽屉）、desk drawer（办公桌抽屉）、pull out / open a drawer（拉开抽屉）、junk drawer（杂物抽屉，什么都往里塞的那一格）。和 shelf（开放架子）、cupboard（柜子）区分：drawer 的关键是「拉出来」。",
-        "meaning_short": "抽屉",
-        "example_en": "The spare keys are in the top <strong>drawer</strong> of the desk, right next to the tape.",
-        "example_cn": "备用钥匙在桌子最上面那个抽屉里，就在胶带旁边。",
-        "tip": "draw(拉)+er(能…的东西)=「能拉出来的东西」=抽屉；搭配 pull out / shut a drawer；junk drawer 是每家都有的「杂物抽屉」，租房整理时最经典的一格。",
-        "tip_short": "draw(拉)+er=拉出来的格子=抽屉；junk drawer杂物抽屉；pull out a drawer拉开抽屉"
-      },
-      {
-        "word": "clog",
-        "phonetic": "/klɒɡ/",
-        "pos": "v. / n.",
-        "meaning": "堵塞、堵住；也指「阻塞物」。居家高频（尤其租房、养猫）：the sink is clogged（水槽堵了）、a clogged drain（堵住的下水道）、clog the toilet（把马桶堵了）；技术语境里也可说 clog the pipeline（堵住流程/管道）。近义 block，但 clog 更偏「被毛发、油污、杂物一点点糊住」的那种堵。",
-        "meaning_short": "堵塞；堵住；阻塞物",
-        "example_en": "The bathroom sink is <strong>clogged</strong> again — I think it's cat hair, not the pipe.",
-        "example_cn": "浴室水槽又堵了，我猜是猫毛，不是管子的问题。",
-        "tip": "读起来就像被卡住时「咯喽」那一声；毛发、油污慢慢糊死用 clog，比 block 更有画面；搭配 clogged drain / unclog the sink（疏通水槽，un- 表「去掉堵」）。",
-        "tip_short": "堵住(毛发油污糊死)；clogged drain堵了的下水道，unclog疏通；比block更偏慢慢糊住"
+        "word": "vacuum",
+        "phonetic": "/ˈvækjuːm/",
+        "pos": "n. / v.",
+        "meaning": "吸尘器；用吸尘器打扫；也指「真空」。居家高频（尤其养猫、租房）：vacuum the floor / couch（吸地/吸沙发）、run the vacuum（开吸尘器）、vacuum cleaner（吸尘器）、cat hair everywhere — I need to vacuum again（猫毛到处都是，得再吸一遍）。名动两用，比英式口语 hoover 更通用。",
+        "meaning_short": "吸尘器；用吸尘器打扫；真空",
+        "example_en": "I have to <strong>vacuum</strong> the couch again — the cat has shed all over it.",
+        "example_cn": "沙发又得吸一遍了，猫毛掉得到处都是。",
+        "tip": "vac(空，同 vacant/vacate)+uum=抽成空=真空→吸尘器把灰吸空；名动两用 vacuum the couch；养猫吸毛的救命词，比 sweep(扫)更对付毛发。",
+        "tip_short": "vac(空)=抽空→真空/吸尘器；名动两用vacuum the couch；养猫吸毛全靠它，比sweep更对症"
       }
     ]
   },
   "history": [
+    {
+      "date": "2026-12-30",
+      "weekday": "星期三",
+      "words": [
+        {
+          "word": "retrospective",
+          "phonetic": "/ˌretrəˈspektɪv/",
+          "pos": "n. / adj.",
+          "meaning_short": "复盘会；回顾的",
+          "tip_short": "retro(回)+spect(看)=往回看=复盘会；sprint retrospective迭代复盘，口语简称retro"
+        },
+        {
+          "word": "hotfix",
+          "phonetic": "/ˈhɒtfɪks/",
+          "pos": "n.",
+          "meaning_short": "热修复；紧急补丁",
+          "tip_short": "hot(线上紧急)+fix=热修复，跳过常规发版直接补线上；vs rollback回滚"
+        },
+        {
+          "word": "rollout",
+          "phonetic": "/ˈrəʊlaʊt/",
+          "pos": "n.",
+          "meaning_short": "分批上线；逐步推行；灰度发布",
+          "tip_short": "roll out(铺开)的名词=分批/灰度上线；phased rollout分阶段放量，vs deploy只管部署"
+        },
+        {
+          "word": "drawer",
+          "phonetic": "/drɔː(r)/",
+          "pos": "n.",
+          "meaning_short": "抽屉",
+          "tip_short": "draw(拉)+er=拉出来的格子=抽屉；junk drawer杂物抽屉；pull out a drawer拉开抽屉"
+        },
+        {
+          "word": "clog",
+          "phonetic": "/klɒɡ/",
+          "pos": "v. / n.",
+          "meaning_short": "堵塞；堵住；阻塞物",
+          "tip_short": "堵住(毛发油污糊死)；clogged drain堵了的下水道，unclog疏通；比block更偏慢慢糊住"
+        }
+      ]
+    },
     {
       "date": "2026-12-29",
       "weekday": "星期二",
@@ -1544,47 +1585,6 @@
           "pos": "n. (uncountable)",
           "meaning_short": "家具",
           "tip_short": "家具不可数，论“件”不说复数"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-12",
-      "weekday": "星期四",
-      "words": [
-        {
-          "word": "invoice",
-          "phonetic": "/ˈɪnvɔɪs/",
-          "pos": "n./v.",
-          "meaning_short": "发票；开票",
-          "tip_short": "把账“喊”给对方听"
-        },
-        {
-          "word": "overtime",
-          "phonetic": "/ˈəʊvətaɪm/",
-          "pos": "n./adv.",
-          "meaning_short": "加班；加班费",
-          "tip_short": "超过时间就是加班"
-        },
-        {
-          "word": "landlord",
-          "phonetic": "/ˈlændlɔːd/",
-          "pos": "n.",
-          "meaning_short": "房东",
-          "tip_short": "土地的主人就是房东"
-        },
-        {
-          "word": "groceries",
-          "phonetic": "/ˈɡrəʊsəriz/",
-          "pos": "n. (pl.)",
-          "meaning_short": "食品杂货；日常采买",
-          "tip_short": "买菜买货，习惯用复数"
-        },
-        {
-          "word": "expire",
-          "phonetic": "/ɪkˈspaɪə(r)/",
-          "pos": "v.",
-          "meaning_short": "到期；失效",
-          "tip_short": "呼出最后一口气 → 失效"
         }
       ]
     }
